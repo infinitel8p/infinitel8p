@@ -73,7 +73,7 @@
 <!--START_SECTION:waka0-->
 
 ```txt
-From: 23 January 2023 - To: 23 December 2026
+From: 23 January 2023 - To: 24 December 2026
 
 Total Time: 2,866 hrs 55 mins
 
